@@ -10,4 +10,4 @@ En este contexto, la **Ciencia de Datos** actúa como el motor que permite extra
 
 ## Contenido del Repositorio
 * `README.md`: Documentación general del proyecto y análisis teórico.
-* `promedio.py`: Script modularizado en Python que implementa y documenta mediante *docstrings* el cálculo del promedio aritmético de una lista de números.
+* `Guaman Brayan Practico`: Script modularizado en Python que implementa y documenta mediante *docstrings* el cálculo del promedio aritmético de una lista de números.
